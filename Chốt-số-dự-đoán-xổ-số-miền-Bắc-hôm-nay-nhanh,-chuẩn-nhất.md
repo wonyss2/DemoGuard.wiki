@@ -27,6 +27,7 @@ _Kinh nghiệm soi cầu lô đề miền Bắc hàng ngày đơn giản, dễ t
 
 
 **Hướng dẫn cách bắt lô kép miền Bắc**
+
 Cầu lô kép miền Bắc hiện nay có thể dự đoán chốt số lô đề đơn giản dựa vào các dấu hiệu sau:
 
 Đầu hoặc đuôi lô câm A thì hôm sau bắt kép AA nuôi khung 3 ngày
