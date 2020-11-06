@@ -31,7 +31,11 @@ _Kinh nghiệm soi cầu lô đề miền Bắc hàng ngày đơn giản, dễ t
 Cầu lô kép miền Bắc hiện nay có thể dự đoán chốt số lô đề đơn giản dựa vào các dấu hiệu sau:
 
 Đầu hoặc đuôi lô câm A thì hôm sau bắt kép AA nuôi khung 3 ngày
+
 Nếu đầu và đuôi giải đặc biệt giống nhau thì hôm sau bắt kép chính là số kép từ đầu đuôi GĐB đó
+
 Khi giải đặc biệt có 2 số liền nhau giống nhau thì nuôi lô kép nuôi khung 3 ngày chính là cặp số giống nhau đó.
+
 Nếu giải 7 có số đầu và số cuối xsmb giống nhau thì có thể thiết lập soi cầu lô kép miền Bắc chốt số chuẩn dựa vào đầu giải 7.2 và đuôi giải 7.4 để chọn cầu.
+
 Trên đây là một số những chia sẻ các bí quyết soi cầu dự đoán **[XSKTMN](http://nxt.flamingo3d.com/profiles/blogs/nhung-cach-tinh-lo-de-chinh-xac-nhat-nam-2019-ban-khong-the-bo)** chốt số lô đề hàng ngày chuẩn xác được các cao thủ chốt số chia sẻ hàng ngày. Chúc các bạn thành công với các phương pháp dự đoán trên.
